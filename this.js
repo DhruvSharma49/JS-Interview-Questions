@@ -17,14 +17,14 @@
 
 // ANS.
 
-// Because the js internally ye karta hai 
+// Because the js internally ye karta hai
 // handler=user,greet;
 // handler()
 
 // Sloution is call event like this........
 
 // button.addEventListener("click", () => user.greet.bind(user));
-                        //OR
+//OR
 // button.addEventListener("click", () => user.greet());
 
 //===========================================================
@@ -42,8 +42,6 @@
 
 // obj.greet();//sammer
 
-//Q. Why the output is blank solve it
-
 //===========================================================
 
 //Q. What will be output
@@ -57,7 +55,7 @@
 //   }
 // };
 
-// obj.greet();// undefined 
+// obj.greet();// undefined
 
 //===========================================================
 
@@ -131,6 +129,9 @@
 // };
 
 //  (obj.greet)();
+            //OR
+//  const fn = obj.greet;
+// fn(); // plain function call
 
 //===========================================================
 
@@ -191,7 +192,7 @@
 //   }
 // };
 
-// setTimeout(obj.greet, 0);
+// setTimeout(obj.greet(), 0);
 
 //===========================================================
 
@@ -223,9 +224,6 @@
 
 //Q. What will be output
 
-// const obj = { test };
-// obj.test();
-
 // const obj = {
 //   name: "Sameer",
 //   greet() {
@@ -253,5 +251,6 @@
 // };
 
 // obj.greet()();
+
 
 
