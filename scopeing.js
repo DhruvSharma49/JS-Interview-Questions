@@ -30,7 +30,7 @@
 // }
 // let b=a;
 // {
-//     var b=400;      // var b already declare ho chucka hai using let b=a. Same scope ma let ka baad var se same name dubara nahibkar sakte
+//     var b=400;      // var b already declare ho chucka hai using let b=a. Same scope ma let ka baad var se same name dubara nahib kar sakte
 //     console.log("Block Scope",b)
 // }
 
@@ -107,7 +107,7 @@
 // | Hoisting              | ✅ Yes (`undefined`) | ✅ Yes (TDZ) | ✅ Yes (TDZ) |
 // | TDZ                   | ❌ No                | ✅ Yes       | ✅ Yes       |
 // | Block `{}` respect    | ❌ No                | ✅ Yes       | ✅ Yes       |
-// | Must initialize       | ❌ No                | ❌ No        | ✅ Yes       |
+// | Must initialize       | ❌ No                | ❌ No        | ✅ Yes       | 
 
 // IMPORTANT (const object)
 
@@ -194,7 +194,7 @@
 
 //===========================================================
 
-//Q.What will be 
+//Q.What will be outputz
 
 // ANS.
 
@@ -273,3 +273,18 @@
 // }
 
 // sayMyname()
+
+
+
+
+// let num = "10"
+
+// if(num == 10){
+
+// console.log("this is number")
+// }
+// else{ 
+
+// console.log("this is not a number")
+// }
+ 

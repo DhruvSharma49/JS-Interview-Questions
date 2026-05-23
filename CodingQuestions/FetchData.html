@@ -1,0 +1,39 @@
+//Fetch the api and display th data
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch Data</title>
+</head>
+<body>
+
+    <h2>Fetch Data</h2>
+
+    <button onclick="loadData()">Load Data</button>
+
+    <pre id="output"></pre>
+
+    <script>
+        async function loadData() {
+            try {
+                const res = await fetch("https://fakestoreapi.com/products");
+                const data = await res.json();
+
+                document.getElementById("output").textContent =
+                    JSON.stringify(data,null,1);
+
+            } catch (error) {
+                console.log("Error:", error);
+            }
+        }
+    </script>
+
+</body>
+</html>
+
+
+
