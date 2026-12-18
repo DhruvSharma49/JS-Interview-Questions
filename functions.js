@@ -43,16 +43,34 @@
 //Ans.
 
 // function once(fn) {
-//   let done = false;
+//   let done = false;  
 //   let result;
 //   return function (...args) {
-//     if (!done) {
+//     if (!done) { // true
 //       result = fn.apply(this, args);
 //       done = true;
 //     }
 //     return result;
 //   };
 // }
+
+// function greet(name) {
+//   console.log("Hello " + name);
+//   return "Done";
+// }
+
+// const onlyOnce = once(greet);
+
+// console.log(onlyOnce("Dhruv"));
+// console.log(onlyOnce("Ankit"));
+// console.log(onlyOnce("Pagal"));
+
+
+// done = false
+// !done = true   → function chalega ✅
+
+// done = true
+// !done = false  → function nahi chalega ❌
 
 //===========================================================
 

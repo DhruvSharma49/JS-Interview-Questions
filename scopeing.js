@@ -274,8 +274,9 @@
 
 // sayMyname()
 
+//===========================================================
 
-
+//Q. What will be output
 
 // let num = "10"
 
@@ -288,3 +289,19 @@
 // console.log("this is not a number")
 // }
  
+//===========================================================
+
+// Q. Difference between == and ===?
+
+// The == operator compares two values after performing type coercion if necessary.
+
+// The === operator compares both value and data type without performing type coercion.
+
+// That's why === is generally preferred in JavaScript.
+
+                    // console.log(5 == "5");  // true
+
+                    // console.log(5 === "5"); // false
+                    
+//===========================================================
+                   
